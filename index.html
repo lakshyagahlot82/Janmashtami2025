@@ -27,6 +27,8 @@
         padding: 15px; /* Add some padding for small screens */
     }
 
+
+  
     /* === PRE-LOADER === */
     #preloader {
         position: fixed;
@@ -38,7 +40,7 @@
         justify-content: center;
         align-items: center;
         flex-direction: column;
-        color: #FFD700;
+        color: #ff00fb;
         font-family: 'Tiro Devanagari Hindi', serif;
         font-size: 2rem;
         transition: opacity 1s ease-in-out;
@@ -51,12 +53,15 @@
         50% { opacity: 1; }
     }
 
+   
+
+
     /* === DIVINE BACKGROUND === */
     .bg-divine {
         position: fixed;
         top: 0; left: 0;
         width: 100%; height: 100%;
-        background: radial-gradient(ellipse at 70% 30%, #4a00e0 0%, #0c001a 40%, #000000 100%);
+        background: radial-gradient(ellipse at 70% 30%, #8f25bc 0%, #490697 40%, #313030 100%);
         z-index: -1;
     }
     #stars, #stars2, #stars3 {
@@ -90,7 +95,7 @@
         opacity: 0;
         transform: scale(0.8);
         animation: fadeInContainer 1s 0.5s forwards cubic-bezier(0.25, 1, 0.5, 1);
-        max-width: 95vw;
+        max-width: 100vw;
     }
     @keyframes fadeInContainer {
         to { opacity: 1; transform: scale(1); }
@@ -100,30 +105,30 @@
     .main-heading {
         font-family: 'Great Vibes', cursive;
         font-size: clamp(3rem, 10vw, 5.5rem);
-        color: #FFD700;
-        text-shadow: 0 0 10px #FFD700, 0 0 25px #FFD700, 0 0 45px #ff8c00;
+        color: #ff00fb;
+        text-shadow: 0 0 10px #ff00fb, 0 0 25px #ff00fb, 0 0 45px #e34de6;
         animation: flicker 4s infinite alternate;
     }
     @keyframes flicker {
         0%, 18%, 22%, 25%, 53%, 57%, 100% {
-            text-shadow: 0 0 10px #FFD700, 0 0 25px #FFD700, 0 0 45px #ff8c00, 0 0 70px #ff8c00, 0 0 100px #ff8c00;
+            text-shadow: 0 0 10px #ff00fb, 0 0 25px #ff00fb, 0 0 45px #e34de6, 0 0 70px #e34de6, 0 0 100px #e34de6;
         }
         20%, 24%, 55% { text-shadow: none; }
     }
 
     .wish {
         font-size: clamp(1.2rem, 3vw, 1.5rem);
-        color: #e6d4a7; /* Soft gold */
+        color: #e0a7e6; /* Soft gold */
         margin: 15px 0;
         text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
     }
 
     .kanha-image {
-        width: 200px; height: 200px;
-        margin: 20px auto;
+        width: 250px; height: 250px;
+        margin: 25px auto;
         border-radius: 50%;
-        border: 6px solid #FFD700;
-        box-shadow: 0 0 35px #FFD700, inset 0 0 15px rgba(0,0,0,0.5);
+        border: 6px solid #ff00fb;
+        box-shadow: 0 0 35px #ff00fb, inset 0 0 15px rgba(0,0,0,0.5);
         animation: gentleFloat 5s infinite alternate ease-in-out;
     }
     .kanha-image img {
@@ -136,11 +141,11 @@
     /* === BUTTON === */
     .continue-button {
         font-family: 'Hind', sans-serif;
-        background: linear-gradient(145deg, #FFD700, #ffac33);
-        color: #4a2c00;
+        background: linear-gradient(145deg, #ff00fb, #e34de6);
+        color: #1c1202;
         font-size: 1.4rem; padding: 14px 40px; border: none; border-radius: 50px;
         font-weight: bold; text-transform: uppercase; letter-spacing: 1px;
-        box-shadow: 0 0 20px gold, inset 0 0 5px rgba(255,255,255,0.7);
+        box-shadow: 0 0 20px rgb(230, 1, 251), inset 0 0 5px rgba(255,255,255,0.7);
         cursor: none;
         transition: all 0.3s ease;
         margin-top: 25px;
@@ -148,8 +153,8 @@
     }
     .continue-button:hover {
         transform: scale(1.1) translateY(-5px);
-        box-shadow: 0 0 35px gold, 0 0 60px #FFD700;
-        background: linear-gradient(145deg, #fff08b, #ffc56e);
+        box-shadow: 0 0 35px rgb(255, 0, 187), 0 0 60px #ff00a6;
+        background: linear-gradient(145deg, #ff8bfb, #ff6ee7);
     }
 
     /* === FULLSCREEN VIDEO OVERLAY === */
@@ -250,6 +255,7 @@
 </head>
 <body>
 
+
 <div id="preloader">
     <div class="loader-text">जय श्री कृष्ण</div>
 </div>
@@ -260,7 +266,7 @@
 
 <main class="container">
     <div class="kanha-image">
-        <img src="https://i.pinimg.com/736x/c6/cc/bf/c6ccbf6b7b602015d18895de92664781.jpg" alt="Baal Gopal Krishna">
+        <img src="https://img.freepik.com/premium-psd/psd-happy-krishna-janmashtami-greetings-cards-radha-krishna-png-transparent-background_1157715-3070.jpg" alt="Baal Gopal Krishna">
     </div>
     <h1 class="main-heading">Happy Janmashtami</h1>
     <p class="wish">May the Natkhat Nandlal always give you happiness, health, and prosperity.</p>
@@ -279,6 +285,8 @@
 
 <script>
 window.addEventListener('load', () => {
+
+   
     // Hide pre-loader
     const preloader = document.getElementById('preloader');
     preloader.style.opacity = '0';
@@ -289,6 +297,8 @@ window.addEventListener('load', () => {
 
     const container = document.querySelector('.container');
     const body = document.body;
+
+    
 
     // --- 3D Tilt Effect on Container ---
     container.addEventListener('mousemove', (e) => {
